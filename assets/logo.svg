@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#6b4526"/>
+  <rect x="0" y="176" width="240" height="64" fill="#5d3b20"/>
+  <!-- caderno aberto -->
+  <path d="M52 96 Q86 82 120 96 L120 188 Q86 174 52 188 Z" fill="#f8efdb"/>
+  <path d="M188 96 Q154 82 120 96 L120 188 Q154 174 188 188 Z" fill="#f6ead2"/>
+  <path d="M64 116 Q90 106 110 114 M64 134 Q90 124 110 132 M64 152 Q90 142 110 150"
+        stroke="#c4ac8a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M130 114 Q150 106 176 116 M130 132 Q150 124 176 134 M130 150 Q150 142 176 152"
+        stroke="#c4ac8a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- vela -->
+  <circle cx="66" cy="52" r="34" fill="#ffbe5a" opacity="0.28"/>
+  <path d="M66 22 Q78 44 66 60 Q54 44 66 22" fill="#ffc94d"/>
+  <path d="M66 38 Q72 48 66 57 Q60 48 66 38" fill="#fff6d8"/>
+  <rect x="52" y="62" width="28" height="52" rx="5" fill="#f6eacd"/>
+  <path d="M56 62 h7 v20 a3.5 3.5 0 0 1 -7 0 Z" fill="#fbf3dd"/>
+  <!-- incenso -->
+  <path d="M178 96 C 166 76, 190 66, 178 46 C 168 30, 186 22, 180 8"
+        stroke="#e8e0d0" stroke-width="4" fill="none" stroke-linecap="round"
+        stroke-dasharray="1 9"/>
+  <circle cx="178" cy="100" r="5" fill="#ff7a33"/>
+  <line x1="178" y1="102" x2="164" y2="150" stroke="#8a4a2a" stroke-width="4"
+        stroke-linecap="round"/>
+  <path d="M146 152 h52 a6 6 0 0 1 -6 14 h-40 a6 6 0 0 1 -6 -14 Z" fill="#7c5228"/>
+</svg>
